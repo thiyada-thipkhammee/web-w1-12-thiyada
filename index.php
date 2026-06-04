@@ -11,16 +11,18 @@
       ?>
 
       <form action="">
-            <lavel for="">เลขแม่สูตรคูณ</lavel> <br>
+            <lavel for=""เลขแม่สูตรคูณ</lavel> <br>
             <input type="number" name="num" id="">
             <input type="submit" value="คำนวณ">
       </form>
 
       <?php
             if(isset($_GET["num"])){
-            $num = $_GET["num"];
+                  $num = $_GET["num"];
 
-             echo "สูตรคูณแม่ " . $num;
+                  echo "สูตรคูณแม่ " . $num;
+
+                  for(s)
 
              
             }
